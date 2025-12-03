@@ -1,0 +1,11 @@
+{
+  "name": "propuesta-romantica",
+  "version": "1.0.0",
+  "description": "Una página web especial para hacer una propuesta romántica",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve ."
+  },
+  "author": "Alexis",
+  "license": "MIT"
+}
